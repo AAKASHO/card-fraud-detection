@@ -1,0 +1,13 @@
+rows=200000  fraud rate=0.414%  train=150000 test=50000
+                     pr_auc  roc_auc  threshold  precision  recall
+logistic_regression   0.903    0.996      0.988      0.801   0.855
+gradient_boosting     0.843    0.987      0.103      0.803   0.826
+
+Permutation importance (drop in PR-AUC):
+ card_age_days    -0.0041
+new_device        0.0311
+amount            0.0339
+hour              0.0430
+merchant_risk     0.1060
+txns_last_hour    0.3121
+km_from_home      0.3537
